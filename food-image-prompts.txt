@@ -1,0 +1,35 @@
+Kake Di Hatti website food concept imagery
+
+Generation mode: built-in image_gen tool; three separate generated assets.
+These images are illustrative food styling concepts, not photographs of the actual restaurant's dishes.
+
+Saved asset: dist/assets/paneer-tikka.png
+Final prompt:
+Use case: product-mockup. Asset type: premium Indian restaurant website cutout food photograph for a rotating glass table. Create one photorealistic, beautifully appetizing paneer tikka dish, straight top-down flat lay on a single perfectly round warm ivory ceramic dinner plate, centered and fully visible with a modest clear margin on all sides. Nine thick orange-red paneer cubes with convincing tandoor char and delicate spice texture, with roasted red and green peppers and onion, tiny metal bowl of green mint chutney, red onion rings, lemon wedge, fresh coriander. Art-directed but realistic restaurant plating, crisp high-resolution food textures, warm soft upper-left daylight. Square composition, plate occupies about 88 percent of image width. Truly transparent background outside the plate with preserved alpha, absolutely no table, no surrounding props, no text, no watermarks. No fake checkerboard background. Camera is exactly overhead, circle is not foreshortened.
+
+Saved asset: dist/assets/dal-makhani.png
+Final prompt:
+Use case: product-mockup. Asset type: premium Indian restaurant website cutout food photograph for a rotating glass table. Create one photorealistic, beautifully appetizing dal makhani dish, straight top-down flat lay on a single perfectly round warm ivory ceramic dinner plate, centered and fully visible with a modest clear margin on all sides. On the plate a round aged brass/copper bowl filled with rich deep brown-black lentil curry, creamy butter sheen and delicate elegant cream swirl with a tiny coriander garnish. Torn pieces of golden blistered butter garlic naan neatly along plate edge, with a little pickled red onion. Art-directed but realistic restaurant plating, crisp high-resolution food textures, warm soft upper-left daylight. Square composition, plate occupies about 88 percent of image width. Truly transparent background outside the plate with preserved alpha, absolutely no table, no surrounding props, no text, no watermarks. No fake checkerboard background. Camera is exactly overhead, circle is not foreshortened.
+
+Saved asset: dist/assets/garlic-naan.png
+Final prompt:
+Use case: product-mockup. Asset type: premium Indian restaurant website cutout food photograph for a rotating glass table. Create one photorealistic, beautifully appetizing garlic butter naan dish, straight top-down flat lay on a single perfectly round warm ivory ceramic dinner plate, centered and fully visible with a modest clear margin on all sides. Two large golden teardrop-shaped garlic butter naans with beautifully blistered tandoor char, brushed with glistening melted butter, finely chopped toasted garlic and fresh coriander, overlapping on the plate with a tiny brass bowl of rich orange paneer curry alongside near the plate rim. Art-directed but realistic restaurant plating, crisp high-resolution food textures, warm soft upper-left daylight. Square composition, plate occupies about 88 percent of image width. Truly transparent background outside the plate with preserved alpha, absolutely no table, no surrounding props, no text, no watermarks. No fake checkerboard background. Camera is exactly overhead, circle is not foreshortened.
+
+Technical notes: Each image is 1254 x 1254 RGBA PNG with transparent background outside the plate. Generated source files are retained in the default Codex generated_images directory. Assets were copied intact, without editing.
+
+
+Additional editorial lifestyle concepts
+Generation mode: built-in image_gen tool; two separate generated assets.
+These are illustrative concept photographs, not photographs of this restaurant, its staff, its interior, or actual customers.
+
+Saved asset: dist/assets/tandoor-craft.png
+Final prompt:
+Use case: photorealistic-natural. Asset type: wide editorial lifestyle photograph for a premium North Indian restaurant website, illustrative concept photograph rather than a real location. Create a cinematic 3:2 horizontal photograph of the natural hands and forearms of an Indian chef lifting a beautifully blistered garlic butter naan from the mouth of a glowing traditional clay tandoor. Focus on the warm golden naan, its tiny charred bubbles, garlic and coriander, and ember glow. Deep dark walnut and charcoal surroundings with dramatic fire-lit golden highlights, honest documentary food photography, tangible ceramic soot and dough textures, controlled natural grain. Subject concentrated on the right half, generous dark softly textured negative space across the left half for subsequent web lettering. Grounded realistic action and believable cooking tools. No face needed, no text, no lettering, no watermarks, no branding, no invented identifiable restaurant interior. Avoid generic stainless steel commercial kitchen stock imagery. Full opaque photographic background.
+
+Saved asset: dist/assets/shared-table.png
+Final prompt:
+Use case: photorealistic-natural. Asset type: wide editorial lifestyle photograph for a premium North Indian restaurant website, illustrative concept photograph rather than a real location. Create a cinematic horizontal 3:2 directly overhead editorial photograph of a vibrant shared vegetarian North Indian feast on a richly textured dark walnut table. Several people visible only as natural hands and forearms at the edges, reaching to tear and share garlic butter naan. Include a round copper bowl of creamy dark dal makhani, an ivory platter of charred orange paneer tikka with peppers, a small bowl of green chutney, red onion rings and lemon, two tall glasses of lassi, and a casually folded cream-and-crimson striped linen napkin. Warm late-afternoon directional sunlight creates convincing shadows, rich golden brown, crimson and olive colors, organic imperfect convivial composition. Beautiful high-end food magazine photography, appetizing photorealistic textures, balanced and readable rather than overcrowded. No meat, no text, no lettering, no branding, no watermark, no recognizable real restaurant interior. Full opaque photographic background.
+
+Technical notes: Both assets are opaque 1536 x 1024 PNGs (3:2). They were copied intact from generated outputs, without editing.
+
+

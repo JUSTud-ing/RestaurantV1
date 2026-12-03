@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5ce70">
+  <meta name="description" content="Old Delhi soul. Muzaffarpur heart. Discover Kake Di Hatti through an interactive table of North Indian favourites, legendary naans, and food made for sharing.">
+  <title>Kake Di Hatti — A little turn. A lot of flavour.</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="experience.css">
+  <link rel="preload" href="assets/paneer-tikka.png" as="image">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Kake Di Hatti home"><span class="brand-name">kake di hatti<span class="brand-mark">®</span></span><span class="brand-baseline">THE KING OF NAAN · SINCE 1942</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation"><a class="nav-active" href="#the-table">The table</a><a href="#our-story">Our story</a><a href="#the-menu">The menu</a></nav>
+    <a class="header-visit" href="#visit">Come on over <span class="tiny-flower" aria-hidden="true">✳</span></a>
+    <button class="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden><a href="#the-table">The table</a><a href="#our-story">Our story</a><a href="#the-menu">The menu</a><a href="#visit">Visit us</a></nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="the-table" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 10-7 10S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> OLD DELHI SOUL. MUZAFFARPUR HEART.</p>
+        <h1 id="hero-title">Come hungry.<br>Leave <em>happy.</em></h1>
+        <p class="hero-intro">Big-hearted food. Butter-kissed naan.<br>And always room for one more.</p>
+        <div class="hero-links"><a class="button button-red" href="#the-menu">Explore the menu</a><a class="text-link" href="#visit">Find our table</a></div>
+        <div class="hero-note"><span class="hand-drawn-flower" aria-hidden="true">✳</span><p>A little turn.<br><em>A lot of flavour.</em></p><svg viewBox="0 0 110 50" aria-hidden="true"><path d="M3 15C40 51 75 46 102 9M82 13l23-8-3 24"/></svg></div>
+      </div>
+
+      <div class="table-scene" role="region" aria-roledescription="carousel" aria-label="Rotating glass tasting table" tabindex="0">
+        <div class="glass-table"><div class="glass-grain"></div><div class="table-orbit" aria-hidden="true"></div><div class="glass-wheel" id="glass-wheel">
+          <div class="table-dish" data-dish="0"><img src="assets/paneer-tikka.png" alt="Charred paneer tikka with peppers, mint chutney and lemon on a ceramic plate" width="1024" height="1024" draggable="false" fetchpriority="high"></div>
+          <div class="table-dish" data-dish="1"><img src="assets/dal-makhani.png" alt="Creamy dal makhani in a brass bowl with butter naan" width="1024" height="1024" draggable="false"></div>
+          <div class="table-dish" data-dish="2"><img src="assets/garlic-naan.png" alt="Golden garlic butter naan with a bowl of paneer curry" width="1024" height="1024" draggable="false"></div>
+          <span class="table-etch" aria-hidden="true">good food brings us together</span>
+        </div></div>
+        <div class="veg-stamp" aria-label="Pure vegetarian"><span>PURE VEG.</span><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 31V16M20 25C5 24 7 10 7 10s15-2 13 15Zm0-5C19 5 33 7 33 7s2 15-13 13Z"/></svg><span>FULL HEART.</span></div>
+        <div class="table-instruction"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 11V5a2 2 0 0 1 4 0v6m0-2a2 2 0 0 1 4 0v2m0-1a2 2 0 0 1 4 0v5c0 4-3 6-6 6h-1c-3 0-4-2-6-4l-3-4a2 2 0 0 1 3-2l3 3"/></svg><span>Drag the table. Find your favourite.</span></div>
+      </div>
+
+      <div class="table-footer">
+        <div class="table-caption" aria-live="polite" aria-atomic="true"><span class="eyebrow" id="dish-category">FROM THE TANDOOR</span><h2 id="dish-title">Paneer Tikka</h2><p id="dish-description">A little char. A little spice. A whole lot of soul.</p></div>
+        <div class="dish-navigation"><button class="table-step" id="previous-dish" aria-label="Previous dish">Prev</button><div class="dish-selectors" role="group" aria-label="Choose a dish"><button class="dish-selector is-active" aria-label="Show Paneer Tikka" aria-pressed="true" data-select-dish="0"><img src="assets/paneer-tikka.png" alt="" width="64" height="64"></button><button class="dish-selector" aria-label="Show Dal Makhani" aria-pressed="false" data-select-dish="1"><img src="assets/dal-makhani.png" alt="" width="64" height="64"></button><button class="dish-selector" aria-label="Show Garlic Butter Naan" aria-pressed="false" data-select-dish="2"><img src="assets/garlic-naan.png" alt="" width="64" height="64"></button></div><button class="table-step" id="next-dish" aria-label="Next dish">Next</button></div>
+        <div class="table-count"><span id="dish-count">01</span> <span class="count-rule"></span> 03</div>
+      </div>
+    </section>
+
+    <div class="flavour-strip" aria-label="Made for sharing. Rooted in Delhi. Loved in Muzaffarpur."><div><span>MADE FOR SHARING</span><span aria-hidden="true">✳</span><span>ROOTED IN DELHI</span><span aria-hidden="true">✳</span><span>LOVED IN MUZAFFARPUR</span><span aria-hidden="true">✳</span><span>PASS THE NAAN</span><span aria-hidden="true">✳</span></div></div>
+
+    <section class="craft-section" id="our-story" aria-labelledby="story-heading">
+      <img class="craft-photo" src="assets/tandoor-craft.png" alt="Illustrative fire-lit scene of naan being lifted from a clay tandoor" loading="lazy" width="1536" height="1024">
+      <div class="craft-shade"></div>
+      <div class="craft-topline"><span>THE ART OF DOING IT THE OLD WAY</span><span>CHANDNI CHOWK · EST. 1942</span></div>
+      <div class="craft-copy reveal"><p class="eyebrow">FIRE. FLOUR. A WHOLE LOT OF DIL.</p><h2 id="story-heading">Born in fire.<br>Made to <em>share.</em></h2><p>Before the first bite, there’s the heat of the tandoor. The brush of butter. The little things that make a meal stay with you.</p></div>
+      <div class="craft-bottom"><div class="craft-history reveal"><span class="craft-origin">Old Delhi roots.<br><em>Muzaffarpur heart.</em></span><p>Our story began in Chandni Chowk in 1942. Today, that generous spirit has a place at your table.</p><a href="#the-menu" class="text-link">Taste a little of the story</a></div><div class="craft-seal" aria-hidden="true"><span>GOOD THINGS</span><span class="craft-seal-flower">✳</span><em>take heart.</em></div></div>
+    </section>
+
+    <section class="menu-editorial" id="the-menu" aria-labelledby="menu-heading">
+      <div class="menu-intro reveal"><div><p class="eyebrow">THE THINGS YOU CAME HUNGRY FOR</p><h2 id="menu-heading">A very good kind<br>of <em>indecision.</em></h2></div><div class="menu-intro-aside"><span class="menu-scribble" aria-hidden="true">Go on.<br>Have a little of everything.</span><p>Something smoky. Something buttery.<br>Something to tear, dip, and share.</p><button class="button button-outline" data-open-menu>Explore the selection</button></div></div>
+      <div class="menu-tabs" role="group" aria-label="Filter featured menu"><button class="menu-tab is-active" aria-pressed="true" data-category="all">The favourites</button><button class="menu-tab" aria-pressed="false" data-category="tandoor">From the tandoor</button><button class="menu-tab" aria-pressed="false" data-category="comfort">Comfort in a bowl</button><button class="menu-tab" aria-pressed="false" data-category="naan">Naan, of course</button></div>
+      <div class="featured-dishes" id="featured-dishes">
+        <article class="dish-card dish-card--tandoor reveal" data-menu-category="tandoor"><div class="dish-overline"><span>THE FIRST-BITE FAVOURITE</span><span aria-hidden="true">✳</span></div><button class="dish-card-image" data-show-dish="0" aria-label="Explore Paneer Tikka on the rotating table"><span class="card-word" aria-hidden="true">Stay<br><em>smoky.</em></span><span class="dish-frame-ring" aria-hidden="true"></span><img src="assets/paneer-tikka.png" alt="A platter of smoky paneer tikka" loading="lazy" width="1254" height="1254"><span class="dish-card-action">Give it a turn</span></button><div class="dish-card-text"><span class="veg-symbol" aria-label="Vegetarian"></span><h3>Paneer Tikka</h3><p>Smoky edges. Tender centre.<br>The kind of first bite that gets everyone talking.</p></div></article>
+        <article class="dish-card dish-card--comfort reveal" data-menu-category="comfort"><div class="dish-overline"><span>A LITTLE BOWL OF HAPPINESS</span><span aria-hidden="true">✳</span></div><button class="dish-card-image" data-show-dish="1" aria-label="Explore Dal Makhani on the rotating table"><span class="card-word" aria-hidden="true">Hello,<br><em>comfort.</em></span><span class="dish-frame-ring" aria-hidden="true"></span><img src="assets/dal-makhani.png" alt="Cream-swirled dal makhani and naan" loading="lazy" width="1254" height="1254"><span class="dish-card-action">Give it a turn</span></button><div class="dish-card-text"><span class="veg-symbol" aria-label="Vegetarian"></span><h3>Dal Makhani</h3><p>Deeply buttery. Ridiculously comforting.<br>Save the last piece of naan for this one.</p></div><p class="comfort-marginalia" aria-hidden="true">Some things just feel like home.</p></article>
+        <article class="dish-card dish-card--naan reveal" data-menu-category="naan"><button class="dish-card-image" data-show-dish="2" aria-label="Explore Garlic Butter Naan on the rotating table"><span class="card-word" aria-hidden="true">NAAN</span><img src="assets/garlic-naan.png" alt="Golden garlic butter naan" loading="lazy" width="1254" height="1254"><span class="dish-card-action">Give it a turn</span></button><div class="dish-card-text"><p class="eyebrow">ALL HAIL THE KING OF NAAN</p><h3>Big naan.<br><em>Bigger love.</em></h3><p class="naan-dish-name">Garlic Butter Naan <span class="veg-symbol" aria-label="Vegetarian"></span></p><p>Golden, blistered, and brushed with butter. Made for the middle of the table, never just one plate.</p><div class="naan-ritual" aria-label="Tear. Dip. Repeat."><span>Tear.</span><span>Dip.</span><span><em>Repeat.</em></span></div></div></article>
+      </div>
+      <p class="menu-note">A taste of what’s cooking. View the <a href="https://www.zomato.com/muzaffarpur/kake-di-hatti-muzaffarpur-locality-muzaffarpur-city/order" target="_blank" rel="noopener noreferrer">restaurant’s current menu</a> for prices and availability.</p>
+    </section>
+
+    <section class="feast-section" aria-labelledby="gather-heading"><img class="feast-photo" src="assets/shared-table.png" alt="Illustrative overhead scene of friends sharing naan, paneer tikka and dal around a table" loading="lazy" width="1536" height="1024"><div class="feast-shade"></div><div class="feast-topline"><span>A FEW MORE PLATES.</span><span>A FEW MORE STORIES.</span></div><div class="feast-copy reveal"><p class="eyebrow">THE BEST PART IS WHO YOU SHARE IT WITH</p><h2 id="gather-heading">Full table.<br><em>Full hearts.</em></h2><p>The long lunches. The family catch-ups.<br>The “let’s order one more” kind of evenings.</p><a class="button button-yellow" href="#visit">Bring your people</a></div><span class="feast-note" aria-hidden="true">More hands.<br>More happiness.</span></section>
+
+    <section class="invitation-section" id="visit" aria-labelledby="visit-heading"><div class="invitation-copy reveal"><p class="eyebrow">FROM OUR TABLE TO YOUR EVENING</p><h2 id="visit-heading">Come for <br>the food.<br><em>Stay a little.</em></h2><p>Bring your appetite, your favourite people,<br>and absolutely no plans to rush.</p><a class="text-link" href="tel:+916204231268">Call the restaurant</a><span class="invitation-signoff" aria-hidden="true">With love, Kake Di Hatti.</span></div><div class="place-setting reveal"><svg class="place-fork" viewBox="0 0 30 250" aria-hidden="true"><path d="M5 6v49c0 19 20 19 20 0V6M12 6v51M19 6v51M15 70v169"/></svg><div class="invitation-plate"><span class="plate-flower" aria-hidden="true">✳</span><p class="eyebrow">A PLACE AT THE TABLE</p><h3>Muzaffarpur</h3><address>Mithanpura, opposite<br>Jubba Sahni Park<br><span>Bihar, India</span></address><a class="button button-red" href="https://www.google.com/maps/search/?api=1&amp;query=Kake+Di+Hatti+Mithanpura+Muzaffarpur" target="_blank" rel="noopener noreferrer">Find us here</a><p class="plate-note">Call for timings & group visits.</p></div><svg class="place-spoon" viewBox="0 0 35 250" aria-hidden="true"><path d="M17 72v167M17 72C-5 72-4 7 17 7s22 65 0 65Z"/></svg><span class="setting-caption">YOUR NEXT GOOD MEMORY STARTS HERE.</span></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-top"><a class="brand" href="#"><span class="brand-name">kake di hatti<span class="brand-mark">®</span></span><span class="brand-baseline">BIG NAANS. BIGGER HEARTS.</span></a><p>A little Delhi.<br>A lot of dil.</p><nav aria-label="Footer navigation"><a href="#the-menu">Our menu</a><a href="#our-story">Our story</a><a href="#visit">Visit us</a></nav></div><div class="footer-bottom"><span>© <span id="copyright-year">2026</span> Kake Di Hatti · Muzaffarpur</span><span>Made for the love of good food.</span><button class="footer-note" id="about-concept">About this preview</button></div></footer>
+
+  <dialog id="menu-dialog" class="menu-dialog" aria-labelledby="dialog-title"><div class="dialog-header"><div><p class="eyebrow">A LITTLE SOMETHING FOR EVERY CRAVING</p><h2 id="dialog-title">The <em>selection.</em></h2></div><button class="dialog-close" data-close-dialog aria-label="Close menu">✕</button></div><div class="dialog-tabs" role="group" aria-label="Menu category"><button class="is-active" aria-pressed="true" data-dialog-category="tandoor">Tandoor</button><button aria-pressed="false" data-dialog-category="curries">Curries & dal</button><button aria-pressed="false" data-dialog-category="naan">Naan</button><button aria-pressed="false" data-dialog-category="sweet">Sweet endings</button></div><div id="dialog-menu-items" aria-live="polite"></div><div class="dialog-bottom"><p>Selections from the Muzaffarpur menu.<br>Check the live listing for prices and availability.</p><a class="button button-red" href="https://www.zomato.com/muzaffarpur/kake-di-hatti-muzaffarpur-locality-muzaffarpur-city/order" target="_blank" rel="noopener noreferrer">View current menu</a></div></dialog>
+  <dialog id="concept-dialog" class="concept-dialog" aria-labelledby="concept-title"><button class="dialog-close" data-close-dialog aria-label="Close preview information">✕</button><p class="eyebrow">DESIGN PREVIEW</p><h2 id="concept-title">Made to<br><em>whet the appetite.</em></h2><p>This is an independently created website concept for Kake Di Hatti, Muzaffarpur. The food imagery is AI-generated for art direction and is illustrative, not photography of the restaurant’s actual dishes.</p><p>Menu names and location are based on the restaurant’s <a href="https://www.zomato.com/muzaffarpur/kake-di-hatti-muzaffarpur-locality-muzaffarpur-city/order" target="_blank" rel="noopener noreferrer">public listing</a>; heritage is based on the <a href="https://kakedihatti.com/about" target="_blank" rel="noopener noreferrer">brand’s story</a>. Confirm operational details with the restaurant. This preview does not take orders or reservations.</p></dialog>
+</body>
+</html>

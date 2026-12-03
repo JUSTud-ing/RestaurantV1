@@ -1,0 +1,213 @@
+/* The experience after the glass table: fire, flavour, company, and a place to sit. */
+.craft-section {
+  position: relative;
+  isolation: isolate;
+  min-height: 830px;
+  overflow: hidden;
+  padding: 34px var(--gutter) 52px;
+  background: #221b15;
+  color: #f9e3ac;
+  display: flex;
+  flex-direction: column;
+}
+.craft-photo, .craft-shade, .feast-photo, .feast-shade {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+.craft-photo { object-position: 64% 50%; }
+.craft-shade {
+  z-index: -1;
+  background: linear-gradient(90deg, rgba(24,18,13,.92), rgba(24,18,13,.68) 38%, rgba(24,18,13,.07) 72%), linear-gradient(0deg, rgba(24,18,13,.9), transparent 47%);
+}
+.craft-topline, .feast-topline {
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #f9e3ac45;
+  font-size: 12px;
+  letter-spacing: .14em;
+}
+.craft-copy { margin: 78px 0 65px; max-width: 790px; }
+.craft-copy .eyebrow { color: var(--yellow); }
+.craft-copy h2 { font-size: clamp(65px, 7.6vw, 116px); line-height: 1.05; margin: 23px 0 28px; }
+.craft-copy h2 em { color: var(--yellow); }
+.craft-copy > p:last-child { max-width: 365px; font-size: 16px; line-height: 1.85; color: #e2d6c0; }
+.craft-bottom { display: flex; justify-content: space-between; align-items: flex-end; gap: 45px; margin-top: auto; }
+.craft-history { display: grid; grid-template-columns: 230px minmax(250px, 320px); gap: 8px 38px; max-width: 590px; }
+.craft-origin { grid-row: span 2; font: 500 28px/1.28 var(--serif); letter-spacing: -.035em; }
+.craft-history p { font-size: 14px; color: #d7c9b3; line-height: 1.7; }
+.craft-history .text-link { width: fit-content; color: var(--yellow); margin-top: 6px; }
+.craft-seal { width: 142px; height: 142px; flex-shrink: 0; border: 1px solid #f5ce7080; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; transform: rotate(12deg); margin-right: 8px; color: var(--yellow); }
+.craft-seal > span:first-child { font-size: 11px; letter-spacing: .16em; }
+.craft-seal-flower { font-size: 44px; line-height: 1.2; }
+.craft-seal em { font-size: 23px; }
+
+.menu-editorial { padding: 104px var(--gutter) 80px; background: #fbf5e6; overflow: hidden; }
+.menu-intro { display: flex; align-items: flex-end; justify-content: space-between; gap: 60px; margin-bottom: 50px; }
+.menu-intro h2 { font-size: clamp(60px, 6.3vw, 96px); margin-top: 22px; line-height: 1.07; }
+.menu-intro-aside { max-width: 300px; padding-bottom: 7px; }
+.menu-scribble { display: inline-block; font: italic 500 24px/1.15 var(--serif); transform: rotate(-7deg); margin: 0 0 28px 35px; position: relative; }
+.menu-scribble:after { content: ''; position: absolute; width: 120px; height: 10px; border-bottom: 1px solid var(--red); border-radius: 50%; left: 8px; bottom: -10px; }
+.menu-intro-aside p { font-size: 16px; line-height: 1.75; color: #7a6651; margin-bottom: 22px; }
+.menu-editorial .menu-tabs { gap: 38px; margin-bottom: 54px; border-color: #862c2430; }
+.menu-editorial .menu-tab { font-size: 14px; padding: 16px 0; }
+.menu-editorial .featured-dishes { grid-template-columns: 1.18fr 1fr; column-gap: 8%; row-gap: 65px; min-height: 0; }
+.menu-editorial .dish-card { min-width: 0; }
+.dish-overline { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 17px; font-size: 12px; letter-spacing: .12em; }
+.dish-overline > span:last-child { font-size: 24px; line-height: 1; }
+.menu-editorial .dish-card-image { aspect-ratio: 1 / 1.05; background: #f0d17b; overflow: hidden; border-radius: 48% 48% 0 0; isolation: isolate; }
+.menu-editorial .card-word { color: var(--red); opacity: 1; top: 42px; font: 500 clamp(46px, 5.5vw, 85px)/.95 var(--serif); letter-spacing: -.055em; z-index: 0; }
+.menu-editorial .card-word em { font-size: 1.05em; }
+.menu-editorial .dish-card-image img { width: 100%; max-width: 110%; margin: 105px 0 0; position: relative; z-index: 1; filter: drop-shadow(7px 22px 14px #553b2e30); transform: rotate(-9deg); transition: transform .8s cubic-bezier(.2,.75,.2,1); }
+.menu-editorial .dish-card-image:hover img, .menu-editorial .dish-card-image:focus-visible img { transform: rotate(2deg) scale(1.055); }
+.dish-frame-ring { position: absolute; width: 85%; height: 85%; border: 1px solid #862c2425; border-radius: 50%; bottom: -13%; left: 7.5%; z-index: -1; }
+.menu-editorial .dish-card-action { bottom: 24px; right: 24px; border-radius: 0; padding: 9px 15px; font-size: 12px; z-index: 2; background: var(--cream); color: var(--red); display: block; opacity: 1; transform: none; }
+.menu-editorial .dish-card-text { padding: 24px 0 22px; border-bottom: 1px solid var(--line); }
+.menu-editorial .dish-card-text h3 { font: 500 37px/1.2 var(--serif); letter-spacing: -.04em; padding-right: 25px; }
+.menu-editorial .dish-card-text p { font-size: 16px; max-width: none; line-height: 1.7; color: #7a6651; margin-top: 12px; }
+.menu-editorial .dish-card-text > .veg-symbol { top: 39px; }
+.menu-editorial .dish-card--comfort { margin-top: 138px; }
+.menu-editorial .dish-card--comfort .dish-card-image { background: #3e4d37; border-radius: 0; aspect-ratio: 1 / 1.1; }
+.menu-editorial .dish-card--comfort .card-word { color: #f6dda2; font-size: clamp(46px, 4.5vw, 70px); text-align: left; padding-left: 27px; top: 28px; }
+.menu-editorial .dish-card--comfort .dish-card-image img { margin-top: 110px; width: 110%; transform: translateX(13%) rotate(12deg); }
+.menu-editorial .dish-card--comfort .dish-card-image:hover img, .menu-editorial .dish-card--comfort .dish-card-image:focus-visible img { transform: translateX(8%) rotate(0deg) scale(1.05); }
+.menu-editorial .dish-card--comfort .dish-frame-ring { border-color: #f6dda245; width: 110%; height: 100%; left: 15%; bottom: -20%; }
+.comfort-marginalia { font: italic 500 24px/1.35 var(--serif); transform: rotate(-5deg); text-align: right; margin: 30px 10px 0 0; }
+.menu-editorial .dish-card--naan { grid-column: 1 / -1; position: relative; display: grid; grid-template-columns: .95fr 1.05fr; align-items: center; background: var(--red); color: var(--yellow); padding: 20px 20px 20px 6%; overflow: hidden; }
+.menu-editorial .dish-card--naan .dish-card-image { grid-column: 2; grid-row: 1; aspect-ratio: 1 / .95; background: transparent; border-radius: 0; overflow: visible; }
+.menu-editorial .dish-card--naan .card-word { font-family: var(--sans); font-style: normal; font-size: clamp(100px, 13vw, 200px); font-weight: 600; color: transparent; -webkit-text-stroke: 1px #f5ce7080; line-height: 1; top: 2%; left: -13%; width: 125%; letter-spacing: -.07em; }
+.menu-editorial .dish-card--naan .dish-card-image img { margin-top: 0; width: 110%; transform: rotate(19deg) translate(1%, 8%); filter: drop-shadow(10px 23px 15px #38120c50); }
+.menu-editorial .dish-card--naan .dish-card-image:hover img, .menu-editorial .dish-card--naan .dish-card-image:focus-visible img { transform: rotate(6deg) translate(1%, 8%) scale(1.05); }
+.menu-editorial .dish-card--naan .dish-card-action { background: var(--yellow); }
+.menu-editorial .dish-card--naan .dish-card-text { grid-column: 1; grid-row: 1; padding: 30px 18px 30px 0; border: 0; position: relative; z-index: 3; pointer-events: none; }
+.menu-editorial .dish-card--naan .dish-card-text .eyebrow { font-size: 12px; color: var(--yellow); letter-spacing: .12em; margin: 0 0 25px; }
+.menu-editorial .dish-card--naan h3 { font-size: clamp(48px, 5.2vw, 78px); line-height: 1.04; padding: 0; }
+.menu-editorial .dish-card--naan .dish-card-text > p:not(.eyebrow) { color: #f1d4ae; max-width: 340px; font-size: 16px; }
+.menu-editorial .dish-card--naan .naan-dish-name { display: flex; align-items: center; gap: 12px; margin-top: 26px; font-weight: 600; color: var(--yellow); }
+.naan-dish-name .veg-symbol { position: relative; top: auto; right: auto; border-color: var(--yellow); }
+.naan-dish-name .veg-symbol:after { background: var(--yellow); }
+.naan-ritual { display: flex; gap: 18px; align-items: center; margin-top: 30px; font: 500 26px/1 var(--serif); }
+.naan-ritual > span + span { border-left: 1px solid #f5ce7050; padding-left: 18px; }
+.menu-editorial .menu-note { text-align: center; border: 0; margin: 28px 0 0; padding: 0; font-size: 14px; }
+.menu-editorial .featured-dishes.is-filtered { grid-template-columns: minmax(0, 1fr); }
+.menu-editorial .featured-dishes.is-filtered .dish-card:not([hidden]) { margin: 0 auto; width: min(560px, 100%); }
+.menu-editorial .featured-dishes.is-filtered .dish-card--naan:not([hidden]) { width: 100%; }
+
+.feast-section { min-height: 780px; padding: 35px var(--gutter) 65px; position: relative; isolation: isolate; overflow: hidden; background: #3b291d; color: var(--cream); display: flex; flex-direction: column; }
+.feast-photo { object-position: center 45%; }
+.feast-shade { z-index: -1; background: linear-gradient(90deg, #1b160e88, #1b160e08 75%), linear-gradient(0deg, #1b160ee8, #1b160e60 45%, #1b160e20 80%, #1b160e77); }
+.feast-copy { margin-top: auto; padding-top: 170px; max-width: 750px; }
+.feast-copy .eyebrow { color: #f9dfa5; }
+.feast-copy h2 { font-size: clamp(70px, 8.5vw, 130px); line-height: 1; margin: 20px 0 28px; }
+.feast-copy h2 em { color: var(--yellow); }
+.feast-copy p:not(.eyebrow) { font-size: 16px; line-height: 1.8; color: #eee3cc; }
+.feast-copy .button { margin-top: 27px; }
+.feast-note { position: absolute; right: 7%; bottom: 80px; font: italic 500 36px/1.15 var(--serif); text-align: center; transform: rotate(8deg); color: #f9dfa5; }
+.feast-note:before { content: ''; position: absolute; inset: -25px -35px; border: 1px solid #f9dfa580; border-radius: 50%; transform: rotate(-15deg); }
+
+.invitation-section { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 9%; padding: 100px var(--gutter) 110px; background: #293c32; color: #f4d78f; position: relative; overflow: hidden; }
+.invitation-section:before { content: ''; position: absolute; inset: 0; pointer-events: none; opacity: .08; background-image: repeating-linear-gradient(0deg, transparent 0 3px, #f4d78f40 3px 4px),repeating-linear-gradient(90deg, transparent 0 3px, #f4d78f30 3px 4px); }
+.invitation-copy { position: relative; }
+.invitation-copy .eyebrow { font-size: 12px; }
+.invitation-copy h2 { font-size: clamp(62px, 6.4vw, 98px); line-height: 1.04; margin: 27px 0; }
+.invitation-copy > p:not(.eyebrow) { font-size: 16px; line-height: 1.8; color: #d8d9bc; margin-bottom: 24px; }
+.invitation-copy .text-link { font-size: 14px; }
+.invitation-signoff { display: block; margin-top: 46px; font: italic 500 26px/1.4 var(--serif); transform: rotate(-5deg); transform-origin: left; }
+.place-setting { padding: 40px 12px; position: relative; }
+.invitation-plate { width: 100%; aspect-ratio: 1; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; color: var(--red); position: relative; background: radial-gradient(circle at 45% 40%, #fffbeb 0 54%, #e8dfc7 55%, #f8f1de 58%, #faf5e5 67%, #ddd2b4 69%, #f5edd7 70%); box-shadow: 15px 25px 25px #12261f55, 0 2px 2px #ffffef60 inset; }
+.invitation-plate:before { content: ''; position: absolute; inset: 8%; border: 1px solid #b09c7045; border-radius: 50%; pointer-events: none; }
+.plate-flower { font-size: 34px; line-height: 1; margin-bottom: 12px; }
+.invitation-plate .eyebrow { font-size: 10px; letter-spacing: .12em; }
+.invitation-plate h3 { font: italic 500 clamp(32px, 3.1vw, 48px)/1.2 var(--serif); letter-spacing: -.05em; margin: 10px 0 17px; }
+.invitation-plate address { font-size: 15px; line-height: 1.6; font-style: normal; text-align: center; }
+.invitation-plate address span { color: #85735b; font-size: 12px; }
+.invitation-plate .button { min-height: 44px; padding: 10px 20px; font-size: 13px; margin-top: 20px; position: relative; }
+.plate-note { font-size: 11px; margin-top: 12px; color: #85735b; }
+.place-fork, .place-spoon { position: absolute; height: 55%; width: 30px; stroke: #d8bf7b; stroke-width: 2.5; fill: none; stroke-linejoin: round; stroke-linecap: round; top: 21%; }
+.place-fork { left: -35px; }.place-spoon { right: -35px; }
+.setting-caption { display: block; position: absolute; bottom: -6px; width: 100%; left: 0; font-size: 11px; letter-spacing: .14em; text-align: center; color: #c7ccad; }
+.site-footer { padding-top: 55px; }
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .craft-photo, .feast-photo { height: 115%; top: -7.5%; animation: dining-parallax linear both; animation-timeline: view(); animation-range: entry 0% exit 100%; }
+    @keyframes dining-parallax { from { transform: translateY(-4%); } to { transform: translateY(4%); } }
+  }
+}
+@media (min-width: 1600px) {
+  .craft-section, .menu-editorial, .feast-section, .invitation-section { padding-left: max(var(--gutter),calc((100vw - 1440px)/2)); padding-right: max(var(--gutter),calc((100vw - 1440px)/2)); }
+  .invitation-plate { max-width: 540px; margin-inline: auto; }
+}
+@media (max-width: 1150px) {
+  .craft-section { min-height: 780px; }
+  .craft-copy { margin-top: 65px; }.craft-copy h2 { font-size: 8vw; }
+  .craft-history { grid-template-columns: 190px 270px; gap: 10px 25px; }.craft-origin { font-size: 25px; }
+  .menu-intro { gap: 35px; }.menu-intro h2 { font-size: 6.8vw; }.menu-intro-aside { max-width: 255px; }
+  .menu-editorial .featured-dishes { column-gap: 6%; row-gap: 50px; }
+  .menu-editorial .dish-card--comfort { margin-top: 110px; }
+  .menu-editorial .card-word { top: 27px; }.menu-editorial .dish-card-image img { margin-top: 100px; }
+  .menu-editorial .dish-card--comfort .card-word { top: 23px; padding-left: 22px; }.menu-editorial .dish-card--comfort .dish-card-image img { margin-top: 105px; }
+  .menu-editorial .dish-card-text h3 { font-size: 32px; }.menu-editorial .dish-card--naan h3 { font-size: 5.2vw; }
+  .dish-overline { font-size: 11px; letter-spacing: .08em; }.comfort-marginalia { font-size: 20px; }
+  .menu-editorial .dish-card--naan .dish-card-text > p:not(.eyebrow) { font-size: 15px; }.naan-ritual { font-size: 23px; }
+  .feast-section { min-height: 730px; }.feast-note { font-size: 30px; }
+  .invitation-section { gap: 7%; padding-top: 85px; padding-bottom: 85px; }
+  .place-setting { padding: 40px 0; }.place-fork { left: -23px; }.place-spoon { right: -23px; }
+  .place-fork, .place-spoon { width: 20px; }.plate-flower { font-size: 27px; margin-bottom: 7px; }
+  .invitation-plate h3 { margin: 8px 0 10px; }.invitation-plate address { font-size: 14px; }
+  .invitation-plate .button { margin-top: 13px; min-height: 40px; padding: 8px 17px; }.plate-note { font-size: 10px; margin-top: 8px; }
+}
+@media (max-width: 800px) {
+  .craft-section { min-height: 850px; padding-top: 28px; padding-bottom: 40px; }
+  .craft-photo { object-position: 68% 50%; }.craft-shade { background: linear-gradient(90deg, #18120de0, #18120d55 80%), linear-gradient(0deg, #18120df5, transparent 65%); }
+  .craft-topline, .feast-topline { font-size: 10px; letter-spacing: .08em; }
+  .craft-copy { margin-top: 75px; margin-bottom: 80px; }.craft-copy h2 { font-size: clamp(60px, 9.4vw, 80px); }
+  .craft-copy > p:last-child { max-width: 340px; }
+  .craft-history { display: block; max-width: 380px; }.craft-origin { display: block; margin-bottom: 17px; font-size: 28px; }
+  .craft-history p { font-size: 14px; }.craft-history .text-link { margin-top: 17px; }.craft-seal { width: 112px; height: 112px; }.craft-seal > span:first-child { font-size: 9px; }.craft-seal em { font-size: 19px; }.craft-seal-flower { font-size: 35px; }
+  .menu-editorial { padding-top: 75px; padding-bottom: 60px; }.menu-intro { align-items: flex-start; gap: 25px; }.menu-intro h2 { font-size: 7vw; }.menu-intro .eyebrow { max-width: 300px; }
+  .menu-intro-aside { max-width: 210px; }.menu-scribble { font-size: 20px; margin-left: 15px; }.menu-intro-aside p { font-size: 14px; }.menu-intro-aside .button { padding: 12px 16px; font-size: 13px; }
+  .menu-editorial .menu-tabs { gap: 28px; margin-bottom: 35px; }.menu-editorial .menu-tab { font-size: 13px; }
+  .menu-editorial .featured-dishes { column-gap: 6%; row-gap: 45px; }.menu-editorial .dish-card--comfort { margin-top: 110px; }
+  .dish-overline { font-size: 9px; letter-spacing: .03em; }.dish-overline > span:last-child { font-size: 20px; }
+  .menu-editorial .card-word { font-size: 47px; top: 27px; }.menu-editorial .dish-card-image img { margin-top: 100px; width: 105%; }
+  .menu-editorial .dish-card--comfort .card-word { font-size: 41px; padding-left: 18px; top: 20px; }.menu-editorial .dish-card--comfort .dish-card-image img { margin-top: 95px; }
+  .menu-editorial .dish-card-image { aspect-ratio: 1/1.15; }.menu-editorial .dish-card--comfort .dish-card-image { aspect-ratio: 1/1.25; }
+  .menu-editorial .dish-card-text h3 { font-size: 29px; }.menu-editorial .dish-card-text p { font-size: 14px; }.menu-editorial .dish-card-text p br { display: none; }.menu-editorial .dish-card-action { bottom: 15px; right: 15px; padding: 7px 10px; }
+  .comfort-marginalia { font-size: 18px; }.menu-editorial .dish-card--naan { padding-left: 5%; padding-right: 10px; }
+  .menu-editorial .dish-card--naan h3 { font-size: 43px; }.menu-editorial .dish-card--naan .dish-card-text .eyebrow { font-size: 10px; margin-bottom: 20px; }.menu-editorial .dish-card--naan .dish-card-text > p:not(.eyebrow) { font-size: 14px; }
+  .menu-editorial .dish-card--naan .card-word { font-size: 16vw; top: -10%; }.menu-editorial .dish-card--naan .dish-card-action { bottom: -15%; }.naan-ritual { font-size: 21px; gap: 10px; }.naan-ritual > span + span { padding-left: 10px; }
+  .feast-section { min-height: 700px; }.feast-copy { padding-top: 150px; }.feast-copy h2 { font-size: 80px; }.feast-note { font-size: 25px; right: 8%; bottom: 95px; }
+  .invitation-section { grid-template-columns: 1fr; padding-top: 70px; padding-bottom: 75px; gap: 40px; }
+  .invitation-copy h2 { font-size: 76px; }.invitation-copy h2 br:first-of-type { display: none; }.invitation-copy h2 br:first-of-type:after { content: ' '; }.invitation-copy h2 { max-width: 580px; }
+  .invitation-signoff { margin-top: 28px; }.place-setting { width: min(460px,calc(100% - 50px)); margin: 0 auto; padding: 20px 0 40px; }
+  .invitation-plate h3 { font-size: 42px; margin: 12px 0 18px; }.plate-flower { font-size: 32px; margin-bottom: 12px; }.invitation-plate .eyebrow { font-size: 11px; }.invitation-plate address { font-size: 16px; }.invitation-plate .button { font-size: 14px; margin-top: 20px; min-height: 44px; }.plate-note { font-size: 12px; margin-top: 12px; }.place-fork { left: -35px; }.place-spoon { right: -35px; }.place-fork, .place-spoon { width: 25px; }.setting-caption { font-size: 10px; }
+}
+@media (max-width: 560px) {
+  .craft-section { min-height: 870px; padding-top: 25px; padding-bottom: 32px; }.craft-photo { object-position: 61% 45%; }.craft-shade { background: linear-gradient(90deg, #18120dc9, #18120d40), linear-gradient(0deg, #18120dfb 0%, #18120daa 28%, transparent 68%, #18120d77); }
+  .craft-topline { gap: 20px; font-size: 10px; padding-bottom: 20px; }.craft-topline span { max-width: 155px; }.craft-topline span:last-child { text-align: right; }
+  .craft-copy { margin-top: 60px; margin-bottom: 105px; }.craft-copy .eyebrow { font-size: 11px; letter-spacing: .09em; }.craft-copy h2 { font-size: clamp(49px,12vw,66px); line-height: 1.1; margin: 20px 0 24px; }.craft-copy > p:last-child { max-width: 290px; font-size: 15px; line-height: 1.8; }
+  .craft-bottom { gap: 20px; align-items: flex-start; }.craft-history { max-width: 260px; }.craft-origin { font-size: 26px; }.craft-history p { font-size: 14px; }.craft-history .text-link { font-size: 13px; }.craft-seal { width: 80px; height: 80px; margin: 5px 0 0; }.craft-seal > span:first-child { font-size: 7px; letter-spacing: .08em; }.craft-seal-flower { font-size: 27px; }.craft-seal em { font-size: 14px; }
+  .menu-editorial { padding-top: 62px; padding-bottom: 45px; }.menu-intro { display: block; margin-bottom: 28px; }.menu-intro .eyebrow { font-size: 11px; letter-spacing: .1em; }.menu-intro h2 { font-size: clamp(44px,11.8vw,63px); margin-top: 20px; }
+  .menu-intro-aside { max-width: none; margin-top: 28px; position: relative; }.menu-scribble { position: absolute; right: 0; bottom: 10px; font-size: 17px; margin: 0; max-width: 120px; }.menu-intro-aside p { font-size: 15px; margin-bottom: 20px; }.menu-intro-aside .button { font-size: 13px; padding: 12px 16px; }
+  .menu-editorial .menu-tabs { gap: 25px; margin-bottom: 32px; }.menu-editorial .menu-tab { font-size: 14px; }
+  .menu-editorial .featured-dishes { grid-template-columns: minmax(0,1fr); row-gap: 44px; }.dish-overline { font-size: 11px; letter-spacing: .07em; }.dish-overline > span:last-child { font-size: 22px; }
+  .menu-editorial .dish-card-image { aspect-ratio: 1 / 1.08; }.menu-editorial .card-word { font-size: 65px; top: 30px; }.menu-editorial .dish-card-image img { width: 104%; margin-top: 112px; }
+  .menu-editorial .dish-card-text { padding: 21px 0 23px; }.menu-editorial .dish-card-text h3 { font-size: 34px; }.menu-editorial .dish-card-text p { font-size: 16px; max-width: none; }.menu-editorial .dish-card-text > .veg-symbol { top: 34px; }
+  .menu-editorial .dish-card--comfort { margin-top: 0; width: 88%; margin-left: auto; }.menu-editorial .dish-card--comfort .dish-card-image { aspect-ratio: 1/1.13; }.menu-editorial .dish-card--comfort .card-word { font-size: 51px; }.menu-editorial .dish-card--comfort .dish-card-image img { margin-top: 105px; width: 110%; }.comfort-marginalia { font-size: 21px; margin-top: 22px; }
+  .menu-editorial .dish-card--naan { display: flex; flex-direction: column-reverse; padding: 35px 25px 20px; margin: 0 calc(-1 * var(--gutter)); width: calc(100% + 2 * var(--gutter)); }
+  .menu-editorial .dish-card--naan .dish-card-text { width: 100%; padding: 0; }.menu-editorial .dish-card--naan .dish-card-text .eyebrow { font-size: 11px; margin-bottom: 20px; }.menu-editorial .dish-card--naan h3 { font-size: 55px; }.menu-editorial .dish-card--naan .dish-card-text > p:not(.eyebrow) { font-size: 16px; max-width: 320px; }.menu-editorial .dish-card--naan .naan-dish-name { margin-top: 24px; }.naan-ritual { font-size: 26px; gap: 18px; margin-top: 25px; }.naan-ritual > span + span { padding-left: 18px; }
+  .menu-editorial .dish-card--naan .dish-card-image { width: 100%; aspect-ratio: 1 / .95; margin-top: 30px; }.menu-editorial .dish-card--naan .card-word { font-size: 31vw; top: 1%; left: -7%; width: 114%; }.menu-editorial .dish-card--naan .dish-card-image img { width: 104%; max-width: 110%; margin-top: 0; transform: rotate(15deg) translate(0,5%); }.menu-editorial .dish-card--naan .dish-card-action { bottom: 10px; right: 5px; }
+  .menu-editorial .menu-note { margin-top: 25px; font-size: 13px; line-height: 1.8; text-align: left; }.menu-editorial .featured-dishes.is-filtered .dish-card--naan:not([hidden]) { margin-inline: calc(-1 * var(--gutter)); width: calc(100% + 2 * var(--gutter)); }
+  .feast-section { min-height: 740px; padding-top: 25px; padding-bottom: 42px; }.feast-photo { object-position: 56% 50%; }.feast-shade { background: linear-gradient(0deg,#1b160ef5,#1b160e88 50%,#1b160e22 80%,#1b160e77); }.feast-topline { font-size: 10px; letter-spacing: .07em; }.feast-copy { padding-top: 250px; }.feast-copy .eyebrow { font-size: 10px; letter-spacing: .1em; }.feast-copy h2 { font-size: clamp(62px,16vw,86px); margin-top: 20px; }.feast-copy p:not(.eyebrow) { font-size: 15px; }.feast-copy .button { margin-top: 23px; }.feast-note { top: 140px; bottom: auto; right: 13%; font-size: 27px; }.feast-note:before { inset: -20px -25px; }
+  .invitation-section { padding-top: 60px; padding-bottom: 65px; gap: 35px; }.invitation-copy .eyebrow { font-size: 10px; letter-spacing: .12em; }.invitation-copy h2 { font-size: clamp(54px,14vw,75px); margin-top: 25px; }.invitation-copy h2 br:first-of-type { display: block; }.invitation-copy > p:not(.eyebrow) { font-size: 15px; }.invitation-copy > p:not(.eyebrow) br { display: none; }.invitation-signoff { font-size: 23px; margin-top: 32px; }
+  .place-setting { width: calc(100% - 22px); padding-bottom: 38px; }.invitation-plate { aspect-ratio: 1; min-height: 310px; }.invitation-plate h3 { font-size: 34px; margin: 8px 0 12px; }.invitation-plate .eyebrow { font-size: 9px; letter-spacing: .08em; }.plate-flower { font-size: 25px; margin-bottom: 8px; }.invitation-plate address { font-size: 13px; }.invitation-plate address span { font-size: 11px; }.invitation-plate .button { min-height: 40px; font-size: 12px; margin-top: 14px; padding: 8px 18px; }.plate-note { font-size: 10px; margin-top: 9px; }.place-fork { left: -18px; }.place-spoon { right: -18px; }.place-fork,.place-spoon { width: 15px; }.setting-caption { font-size: 9px; letter-spacing: .08em; bottom: 0; }
+}
+@media (max-width: 360px) {
+  .craft-copy h2 { font-size: 47px; }.craft-seal { display: none; }.craft-history { max-width: none; }.menu-scribble { display: none; }.menu-intro h2 { font-size: 42px; }.menu-editorial .card-word { font-size: 55px; }.menu-editorial .dish-card--comfort .card-word { font-size: 45px; }.menu-editorial .dish-card--naan h3 { font-size: 49px; }.invitation-plate { min-height: 280px; }.invitation-plate h3 { font-size: 30px; }.plate-flower { display: none; }.plate-note { font-size: 9px; }
+}
