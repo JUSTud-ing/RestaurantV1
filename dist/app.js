@@ -16,6 +16,10 @@
   function placeDishes() {
     const diameter = table.offsetWidth;
     const radius = diameter * .3125;
+    const focusAngle = -140 * Math.PI / 180;
+    // Let the mobile composition centre the selected plate at every table size.
+    table.style.setProperty('--focus-x', `${diameter / 2 + Math.cos(focusAngle) * radius}px`);
+    table.style.setProperty('--focus-y', `${diameter / 2 + Math.sin(focusAngle) * radius}px`);
     document.querySelectorAll('.table-dish').forEach((dish, index) => {
       const theta = (-140 + index * 120) * Math.PI / 180;
       dish.style.left = `${diameter / 2 + Math.cos(theta) * radius}px`;
@@ -63,7 +67,7 @@
   });
   scene.addEventListener('pointerdown', event => {
     if (!event.isPrimary || event.button !== 0) return;
-    drag = {x: event.clientX, y: event.clientY, delta: 0, active: false};
+    drag = {x: event.clientX, y: event.clientY, delta: 0, active: false, sensitivity: event.pointerType === 'touch' ? .34 : .25};
     scene.setPointerCapture(event.pointerId);
   });
   scene.addEventListener('pointermove', event => {
@@ -72,11 +76,12 @@
     const dy = event.clientY - drag.y;
     if (!drag.active && Math.abs(dy) > Math.abs(dx) && Math.abs(dy) > 10) {
       drag = null;
+      if (scene.hasPointerCapture(event.pointerId)) scene.releasePointerCapture(event.pointerId);
       return;
     }
     if (Math.abs(dx) > 7) drag.active = true;
     if (!drag.active) return;
-    drag.delta = Math.max(-115, Math.min(115, dx * .25));
+    drag.delta = Math.max(-115, Math.min(115, dx * drag.sensitivity));
     wheel.style.transition = 'none';
     wheel.style.transform = `rotate(${rotation + drag.delta}deg)`;
   });
@@ -93,6 +98,7 @@
   scene.addEventListener('pointerup', event => finishDrag(event));
   scene.addEventListener('pointercancel', event => finishDrag(event, true));
   window.addEventListener('resize', placeDishes);
+  if ('ResizeObserver' in window) new ResizeObserver(placeDishes).observe(table);
   placeDishes();
   selectDish(0);
 
