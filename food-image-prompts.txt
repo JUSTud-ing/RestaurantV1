@@ -1,4 +1,4 @@
-Kake Di Hatti website food concept imagery
+Ghee & Ember website food concept imagery
 
 Generation mode: built-in image_gen tool; three separate generated assets.
 These images are illustrative food styling concepts, not photographs of the actual restaurant's dishes.

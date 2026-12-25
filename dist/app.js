@@ -3,7 +3,7 @@
   const dishes = [
     {name: 'Paneer Tikka', category: 'FROM THE TANDOOR', description: 'A little char. A little spice. A whole lot of soul.'},
     {name: 'Dal Makhani', category: 'COMFORT IN A BOWL', description: 'Rich, buttery, and worth the last piece of naan.'},
-    {name: 'Garlic Butter Naan', category: 'THE KING OF NAAN', description: 'Golden from the tandoor. Made to be torn and shared.'}
+    {name: 'Garlic Butter Naan', category: 'FRESH FROM THE TANDOOR', description: 'Golden from the tandoor. Made to be torn and shared.'}
   ];
   const scene = document.querySelector('.table-scene');
   const table = document.querySelector('.glass-table');
@@ -153,7 +153,7 @@
     naan: [
       ['Garlic Butter Naan', 'Fresh from the tandoor, brushed with butter and garlic.'],
       ['Cheese Garlic Butter Naan', 'A generous cheese and garlic filling in warm tandoor-baked bread.'],
-      ['Kake Naan Stuff', 'A signature stuffed naan with vegetables, paneer, and cheese.'],
+      ['Paneer & Cheese Naan', 'A signature stuffed naan with vegetables, paneer, and cheese.'],
       ['Aloo Pyaaz Naan', 'The comforting combination of potato and onion.']
     ],
     sweet: [
